@@ -1,0 +1,41 @@
+# UE 编译/缓存产物
+[Bb]inaries/
+[Bb]uild/
+Intermediate/
+DerivedDataCache/
+Saved/
+Shaders/WorkingDirectory/
+DerivedDataCacheBoot/
+
+# 插件里的中间产物
+Plugins/*/Intermediate/
+Plugins/*/Binaries/
+Plugins/*/Saved/
+
+# Visual Studio / Rider / VSCode
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+*.userprefs
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.DotSettings.user
+.vsconfig
+
+# 编译产物
+*.obj *.pdb *.idb *.pch *.dll *.exe *.lib *.exp
+*.o *.a *.dylib *.so *.app
+
+# 崩溃/日志/备份
+*.log *.tmp *.bak *.old *.dmp
+Config/*EditorPerProjectUserSettings.ini
+Config/*Editor.ini.backup
+
+# 系统垃圾
+.DS_Store
+Thumbs.db

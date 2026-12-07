@@ -1,0 +1,32 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "RPG Camera System",
+	"Description": "A stack-based camera system for third-person ARPG with four-layer pipeline: Source, Modifier, Shake, Constraint.",
+	"Category": "Camera",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "RPGCameraSystem",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux",
+			]
+		}
+	],
+	"Plugins": [
+		{ "Name": "ModularGameplay", "Enabled": true }
+	],
+}
